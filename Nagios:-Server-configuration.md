@@ -60,10 +60,8 @@ define service{
         }' >>> /etc/nagios/conf.d/host1.cfg
 
 #restart all services
-systemctl restart httpd nagios nrpe`
-
-
-
+systemctl restart httpd nagios nrpe
+`
 
 
 
