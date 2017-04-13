@@ -1,24 +1,17 @@
 ## NAGIOS script ##
 
+   #!/bin/bash
 
+   #installing nagios packages
+   yum -y install nagios 
 
+   #turn off security enhace of linux
+   setenforce 0
 
-`
-
-
-
-#!/bin/bash
-
-#installing nagios packages
-yum -y install nagios 
-
-#turn off security enhace of linux
-setenforce 0
-
-#installing plugins and nagios client service
-yum -y install nagios-plugins-all nrpe
-
-#enabling and stating services
+   #installing plugins and nagios client service
+   yum -y install nagios-plugins-all nrpe
+ 
+   #enabling and stating services
 systemctl enable nagios httpd nrpe
 systemctl start nrpe
 systemctl start nagios httpd
@@ -65,10 +58,5 @@ define service{
 
 #restart all services
 systemctl restart httpd nagios nrpe
-
-
-
-`
-
 
 
