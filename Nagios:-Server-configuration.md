@@ -3,7 +3,11 @@
 
 
 
-`#!/bin/bash
+`
+
+
+
+#!/bin/bash
 
 #installing nagios packages
 yum -y install nagios 
@@ -61,6 +65,9 @@ define service{
 
 #restart all services
 systemctl restart httpd nagios nrpe
+
+
+
 `
 
 
