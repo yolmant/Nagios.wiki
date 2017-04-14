@@ -30,7 +30,7 @@
              use             linux-server
              host_name       client-test
              alias           client-test
-             address         10.128.0.2
+             address         10.128.0.3
              }
 
       #DEFINING SERVICES
