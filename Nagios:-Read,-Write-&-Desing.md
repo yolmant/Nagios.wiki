@@ -31,7 +31,8 @@ working in a small network as I'm doing now. I placed my component in the curren
     3 directories, 14 files
  
 for a large site. I would organize in diferent directories where each componet and object will have their own directory. for example:
-.
+    
+    .
     ├── cgi.cfg
     ├── conf.d
     │   └── host1.cfg
