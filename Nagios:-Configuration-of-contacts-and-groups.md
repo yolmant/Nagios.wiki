@@ -100,3 +100,15 @@ for example. my configuration:
             alias                   Low Priority Alerts
             members                 lowpriority
             }
+
+finally, you have to add the contacts or contact groups to the file where you define the host or client. follow the example below:
+
+    #define host
+    define host {
+            use             linux-server
+            host_name       client-test
+            alias           client-test
+            address         10.128.0.3
+            contact         high_priority,medium_priority,low_priority
+            contact_groups  high,medium,low
+            }      
