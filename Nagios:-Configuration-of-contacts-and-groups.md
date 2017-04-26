@@ -69,3 +69,11 @@ One example of this is the next configuration:
             host_notification_options         d,u,r,f,s
             host_notification_commands        notify-host-by-email
             }
+
+after add or modify the contact, you are allow to add groups of contacts in the same file using the next parameters:
+
+    define contactgroup{
+            contactgroup_name       admins
+            alias                   Nagios Administrators
+            members                 nagiosadmin
+            }
