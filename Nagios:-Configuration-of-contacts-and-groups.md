@@ -73,7 +73,30 @@ One example of this is the next configuration:
 after add or modify the contact, you are allow to add groups of contacts in the same file using the next parameters:
 
     define contactgroup{
+            contactgroup_name       
+            alias                   
+            members                 
+            }
+
+for example. my configuration:
+
+    define contactgroup{
             contactgroup_name       admins
             alias                   Nagios Administrators
             members                 nagiosadmin
+            }
+    define contactgroup{
+            contactgroup_name       high
+            alias                   High Priority Alerts
+            members                 highpriority
+            }
+    define contactgroup{
+            contactgroup_name       medium
+            alias                   Medium Priority Alerts
+            members                 mediumpriority
+            }
+    define contactgroup{
+            contactgroup_name       low
+            alias                   Low Priority Alerts
+            members                 lowpriority
             }
