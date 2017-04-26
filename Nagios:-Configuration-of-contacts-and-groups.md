@@ -16,55 +16,56 @@ To configure the contacts you must go to the file /etc/nagios/object/contacts.cf
 
 One example of this is the next configuration:
 
-define contact{
-        contact_name                    nagiosadmin             ; Short name of user
-        use                             generic-contact         ; Inherit default values from generic-contact template (defined above)
-        alias                           Nagios Admin            ; Full name of user
-        email                           nagios@localhost        ; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
-        pager                           ***-***-****
-        service_notification_period       24x7
-        service_notification_options      w,u,c,r,f,s
-        service_notification_commands     notify-service-by-email
-        host_notification_period          24x7
-        host_notification_options         d,u,r,f,s
-        host_notification_commands        notify-host-by-email
-        }
-define contact{
-        contact_name                    lowpriority
-        use                             generic-contact
-        alias                           low priority
-        email                           ***********@gmail.com
-        pager                           ***-***-****
-        service_notification_period       24x7
-        service_notification_options      w,u,c,r,f,s
-        service_notification_commands     notify-service-by-email
-        host_notification_period          24x7
-        host_notification_options         d,u,r,f,s
-        host_notification_commands        notify-host-by-email
-        }
-define contact{
-        contact_name                    mediumpriority
-        use                             generic-contact
-        alias                           medium priority
-        email                           ***********8@tmomail.net
-        pager                           ***-***-****
-        service_notification_period       24x7
-        service_notification_options      w,u,c,r,f,s
-        service_notification_commands     notify-service-by-email
-        host_notification_period          24x7
-        host_notification_options         d,u,r,f,s
-        host_notification_commands        notify-host-by-email
-        }
-define contact{
-        contact_name                    highpriority
-        use                             generic-contact
-        alias                           high priority
-        email                           ***********@tmomail.net
-        pager                           ***-***-****
-        service_notification_period       24x7
-        service_notification_options      w,u,c,r,f,s
-        service_notification_commands     notify-service-by-email
-        host_notification_period          24x7
-        host_notification_options         d,u,r,f,s
-        host_notification_commands        notify-host-by-email
-        }
+    define contact{
+            contact_name                    nagiosadmin             ; Short name of user
+            use                             generic-contact         ; Inherit default values from generic-contact template 
+    (defined above)
+            alias                           Nagios Admin            ; Full name of user
+            email                           nagios@localhost        ; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
+            pager                           ***-***-****
+            service_notification_period       24x7
+            service_notification_options      w,u,c,r,f,s
+            service_notification_commands     notify-service-by-email
+            host_notification_period          24x7
+            host_notification_options         d,u,r,f,s
+            host_notification_commands        notify-host-by-email
+            }
+    define contact{
+            contact_name                    lowpriority
+            use                             generic-contact
+            alias                           low priority
+            email                           ***********@gmail.com
+            pager                           ***-***-****
+            service_notification_period       24x7
+            service_notification_options      w,u,c,r,f,s
+            service_notification_commands     notify-service-by-email
+            host_notification_period          24x7
+            host_notification_options         d,u,r,f,s
+            host_notification_commands        notify-host-by-email
+            }
+    define contact{
+            contact_name                    mediumpriority
+            use                             generic-contact
+            alias                           medium priority
+            email                           ***********8@tmomail.net
+            pager                           ***-***-****
+            service_notification_period       24x7
+            service_notification_options      w,u,c,r,f,s
+            service_notification_commands     notify-service-by-email
+            host_notification_period          24x7
+            host_notification_options         d,u,r,f,s
+            host_notification_commands        notify-host-by-email
+            }
+    define contact{
+            contact_name                    highpriority
+            use                             generic-contact
+            alias                           high priority
+            email                           ***********@tmomail.net
+            pager                           ***-***-****
+            service_notification_period       24x7
+            service_notification_options      w,u,c,r,f,s
+            service_notification_commands     notify-service-by-email
+            host_notification_period          24x7
+            host_notification_options         d,u,r,f,s
+            host_notification_commands        notify-host-by-email
+            }
